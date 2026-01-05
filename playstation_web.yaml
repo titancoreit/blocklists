@@ -1,0 +1,5 @@
+playstation_web:
+  domains:
+  - playstation.com
+  - www.playstation.com
+  note: Web surfaces only.

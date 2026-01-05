@@ -1,0 +1,6 @@
+steam_web:
+  domains:
+  - store.steampowered.com
+  - steamcommunity.com
+  - help.steampowered.com
+  note: Web surfaces only; gameplay may still work.

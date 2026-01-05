@@ -1,0 +1,11 @@
+meta:
+  domains:
+  - facebook.com
+  - fbcdn.net
+  - fbsbx.com
+  - messenger.com
+  - instagram.com
+  - whatsapp.com
+  - meta.com
+  note: Bundle Meta properties; DNS-only blocking may affect multiple Meta apps due
+    to shared infrastructure.
